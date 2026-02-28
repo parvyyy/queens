@@ -1,0 +1,22 @@
+{
+  "name": "queens",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.30.3",
+  "devDependencies": {
+    "@types/node": "^25.3.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "ntc": "^0.0.1",
+    "playwright": "^1.58.2",
+    "tinysoup": "^1.1.0"
+  }
+}
